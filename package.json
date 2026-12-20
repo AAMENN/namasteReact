@@ -1,0 +1,21 @@
+{
+  "name": "namastereact",
+  "version": "1.0.0",
+  "description": "capture all code snippet from namaste react course.",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "aman",
+  "license": "ISC",
+  "devDependencies": {
+    "@lezer/lr": "1.4.13",
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "browserlist" : [
+    "last 2 chrome versions"
+  ]
+}

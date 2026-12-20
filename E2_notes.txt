@@ -1,0 +1,55 @@
+1. npm init -> ignite the application
+    Generate package.json file
+2. Install dependency in npm. 
+    Two type of dep. DevDependency(used during dev work, -D) and Normal dependency (required even if in prod)
+    npm install -D parcel -> to install dependency alongwith all transitive dependency
+3. Parcel => web-pack, used to compress, minimise and productionize the code.
+4. Package.json contain high level dependency whereas package-lock.json contain specific dependency 
+5. Every dependency has its own package.json file through which transitive dependency got pulled
+6. Should I put and push node_modules to github? It is huge size. 
+    put node_modules inside .gitignore
+
+7. If package.json and package-lock.json are present, node_modules can be recreates. 
+    It is not required to push node_modules to github.
+
+IGNITE App
+
+$ npx parcel index.html
+
+parcel has created the app and hosted the app to port localhost:1234
+npx command to execute the command. 
+
+cdn-links are not good way to import react. Everytime it makes network call to get react. Install at dependency.
+Add in package.json as react dependency.
+
+react and react-dom needs to be imported. 
+type="module" attribute is used inside script tag in index.html to let browser know that it is a module
+
+As soon as file is saved, it renders the new update to UI. 
+Parce is doing following:
+1. Dev build
+2. Local Server
+3. HMR = Hot Module Replacement (reflecting the change in real time to browser)
+4. Parcel uses File Watching Algorithm written C++, save file triggers save operation from parcel.
+5. Faster builds because of caching. .parcel_cache
+6. Image optimisation
+7. Production Build -> Minification of file
+8. Bundle the file
+9. Compress the file
+10. Consistent hashing 
+11. Code splitting
+12. Differential Bundling - To support older browser. different bundle for different type of browser
+13. Diagnostic
+14. Error Handling
+15. Provide ways to run app over https
+16. Tree Shaking - remove unused code
+
+Production build: Below command for production ready file. Minimize the file. 
+    npx parcel build index.html
+
+Do not put /dist, .parcel-cache to git. 
+
+Browerslist: To support multiple browser
+add it to package.json
+browserslist.dev. 
+configuring that ensure, app should work for these browsers definitely. best work for configured browser.
